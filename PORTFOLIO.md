@@ -51,9 +51,9 @@ The starter project for Matt Pocock's AI Hero course on coding with AI.
 
 2026-08-16 · Python、Markdown · 私有 private
 
-我的 Claude Code 工作設定，包含 skills、agents 和 hooks。部署腳本可以先試跑，也可以回復到上一次部署。
+我的 Claude Code 工作設定，包含 skills、agents 和 hooks，其中部分 skills 改自別人的專案。部署腳本可以先試跑，也可以回復到上一次部署。
 
-My Claude Code setup of skills, agents and hooks, with a deploy script that can roll back.
+My Claude Code setup of skills, agents and hooks, with some skills adapted from other people's projects and a deploy script that can roll back.
 
 ### dojo
 
@@ -91,17 +91,17 @@ A fork of the official OSTEP homework, with my answers on the `playground` branc
 
 2026-03-02 · C
 
-OSTEP 官方範例程式的 fork。我在 `playground` 分支改寫第 2 章的範例做練習。日期是我自己的第一個 commit。
+OSTEP 官方範例程式的 fork。我在 `playground` 分支重新排版第 2 章的範例，並補上註解。日期是我自己的第一個 commit。
 
-A fork of the official OSTEP sample code, where I worked through the chapter 2 examples on the `playground` branch.
+A fork of the official OSTEP sample code, where I reformatted and commented the chapter 2 examples on the `playground` branch.
 
 ### CU_ml
 
 2026-01-24 · Python、Jupyter Notebook · 私有 private
 
-Coursera 上科羅拉多大學波德分校機器學習專項課程的筆記和 lab，從線性迴歸和分類開始，搭配 ISLP 課本。
+Coursera 上科羅拉多大學波德分校機器學習專項課程的教材和 lab，搭配 ISLP 課本。我寫完了前兩份 lab，ISLP 第 2 章的筆記由 Claude 撰寫。
 
-Notes and labs for CU Boulder's machine learning specialization on Coursera.
+Materials for CU Boulder's machine learning specialization on Coursera, where I did the first two labs and Claude wrote the textbook notes.
 
 ## 2025
 
@@ -109,9 +109,9 @@ Notes and labs for CU Boulder's machine learning specialization on Coursera.
 
 2025-12-17 · C、pthreads、socket · 私有 private
 
-喬治亞理工 CS6200「作業系統導論」的自學筆記，讀到執行緒和 pthreads，並寫了第一份習題的多執行緒和 socket 程式。
+自學喬治亞理工 CS6200「作業系統導論」的紀錄，收了到 pthreads 為止的課程逐字稿和測驗截圖，並寫了第一份習題的多執行緒和 socket 程式。
 
-Self-study notes and C exercises for Georgia Tech's CS6200, Introduction to Operating Systems.
+Course transcripts from Georgia Tech's CS6200, Introduction to Operating Systems, with my C programs for the first problem set.
 
 ### StickerSmash
 
@@ -217,9 +217,9 @@ LeetCode problems 1 to 4 solved in C#.
 
 2021-09-21 · C#、.NET 5
 
-csharpexercises.com 上 C# 練習題的解題紀錄。
+csharpexercises.com 的 C# 練習題，答案是另一位作者寫的。我把分開的檔案合併成一個 `Program.cs`，替每題補上題目連結，再加上 `Debug.Assert` 檢查。我自己的 commit 從 2021-10-22 開始。
 
-My answers to exercises from csharpexercises.com.
+Another author's answers to exercises from csharpexercises.com, which I merged into one program and gave `Debug.Assert` checks.
 
 ### [tdd-practice](https://github.com/evilryo0309/tdd-practice)
 
@@ -273,9 +273,9 @@ An unfinished garden defense game with menus, options and character animations.
 
 2021-04-10 · C#、Unity
 
-打磚塊遊戲，共三關。
+跟著教學做的打磚塊遊戲，共三關。
 
-A brick breaker game with three levels.
+A brick breaker game with three levels, made by following a tutorial.
 
 ### [ShaderDevelopmentFromScratchForUnityWithCg](https://github.com/evilryo0309/ShaderDevelopmentFromScratchForUnityWithCg)
 
@@ -283,7 +283,7 @@ A brick breaker game with three levels.
 
 Unity shader 課程的練習，八個章節共 49 個 shader。
 
-49 shaders written across eight chapters of a Unity shader course.
+Practice from a Unity shader course, with 49 shaders across eight chapters.
 
 ### [evilryo0309.github.io](https://github.com/evilryo0309/evilryo0309.github.io)
 
@@ -325,6 +325,6 @@ Eight console examples from chapter 2 of a Visual F# 2017 book.
 
 2019-08-28 · Java、Maven
 
-Jenkins 課程範例專案的 fork，我用它練習 Maven 建置和 checkstyle 檢查。日期是我自己的第一個 commit。
+Jenkins 課程範例專案的 fork，我用它試 Maven 的 checkstyle 外掛設定，並修正 checkstyle 警告。日期是我自己的第一個 commit。
 
-A fork of a Jenkins course project that I used to practise Maven builds and checkstyle.
+A fork of a Jenkins course project, where I tried Maven checkstyle settings and fixed checkstyle warnings.
