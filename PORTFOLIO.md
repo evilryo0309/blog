@@ -32,7 +32,7 @@ A money ledger for one family, with monthly reports and budget alerts, on Fireba
 
 2026-09-25 · TypeScript、React、Vite、Firebase · 私有 private
 
-給一間幼兒園用的點名 PWA。老師在平板上點名，每個孩子有自己的小怪獸；園長可以看所有班級、修正紀錄、匯出 CSV。
+給一間幼兒園用的點名 PWA。老師在平板上點名，也可以替孩子選一隻怪獸或恐龍當夥伴；行政人員可以看所有班級、修正紀錄、匯出 CSV。
 
 A roll-call app for one kindergarten, built for tablets, on Firebase's free plan.
 
@@ -199,9 +199,9 @@ A dating site built along a full-stack course, with an ASP.NET Core API and an A
 
 2022-06-19 · C++、Linux、epoll
 
-C++ socket 程式練習，把 TCP 和 UDP 包成類別，再用 epoll 寫一個小型 HTTP server。
+C++ socket 程式練習，分成幾個獨立的小專案：把 TCP 和 UDP 包成類別、用 epoll 處理多個連線的 TCP server、每個連線開一個執行緒的小型 HTTP server，最後是 UDP 收發和接收 syslog 的程式。
 
-C++ socket practice that ends in a small HTTP server on epoll.
+C++ socket exercises, each a separate small project: TCP and UDP wrapper classes, a TCP server on epoll, a small HTTP server with one thread per connection, and UDP and syslog programs.
 
 ## 2021
 
