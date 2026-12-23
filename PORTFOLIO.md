@@ -1,8 +1,8 @@
 # 作品集 Portfolio
 
-這裡列出我的作品和學習紀錄，新的在前。日期是 repo 的第一個 commit。2017 和 2018 年的七個 Unity 專案例外，日期取自專案自己的檔案記錄的最早建立時間，2021 年 4 月才上傳到 GitHub。標示「私有 private」的 repo 沒有公開，所以只有說明，沒有連結。畫面截圖用的都是示範資料。
+這裡列出我的作品，新的在前。除非條目另外說明，日期是 repo 的第一個 commit。2017 和 2018 年的七個 Unity 專案例外，日期取自專案自己的檔案記錄的最早建立時間，2021 年 4 月才上傳到 GitHub。標示「私有 private」的 repo 沒有公開，所以只有說明，沒有連結。畫面截圖用的都是示範資料。
 
-My projects and study history, newest first. Each date is the repo's first commit, except for the seven Unity projects from 2017 and 2018. Those dates are the earliest creation dates recorded in each project's own files, and I uploaded the projects to GitHub in April 2021. Repos marked private have a description but no link, and every screenshot shows demo data.
+My projects, newest first. Each date is the repo's first commit unless the entry says otherwise, except for the seven Unity projects from 2017 and 2018. Those dates are the earliest creation dates recorded in each project's own files, and I uploaded the projects to GitHub in April 2021. Repos marked private have a description but no link, and every screenshot shows demo data.
 
 ## 2026
 
@@ -10,9 +10,9 @@ My projects and study history, newest first. Each date is the repo's first commi
 
 2026-12-12 · Python、FastAPI、Next.js、SQLite、本地 LLM · 私有 private
 
-跑在餐廳店內主機上的 AI Agent，回答店長「成本為什麼變高、哪道菜最常被剩下」。計算都交給工具做，模型回答前會逐一驗證每個數字，原始資料不離開店。目前是最小版，用的是模擬資料。
+這是一個實驗，只在我自己的筆電上跑過，資料全是模擬的。它是為餐廳店長設計的 AI Agent，回答「成本為什麼變高、哪道菜最常被剩下」這類問題。計算都交給工具做，回答前會逐一確認每個數字都查得到來源。
 
-An AI agent that runs on a restaurant's own machine and checks every number before it answers, now a minimal version on simulated data.
+An experiment that has run only on my own laptop, on simulated data. It is an AI agent designed for restaurant managers, and it checks that every number in an answer has a source.
 
 <img src="assets/nonnai.png" alt="NonnAI 用模擬資料和錄製的模型回覆，回答培根蛋黃麵這週賣了幾份，右側的紀錄顯示第一版草稿的數字驗證未通過，重寫後才通過" width="640">
 
@@ -43,9 +43,9 @@ A roll-call app for one kindergarten, built for tablets, on Firebase's free plan
 
 2026-09-17 · TypeScript、React Router、SQLite、Drizzle · 私有 private
 
-Matt Pocock 的 AI Hero 課程練習 repo，目前只有課程的起始專案。
+Matt Pocock 的 AI Hero 課程練習 repo，包含課程的起始專案，以及我自己做的一版課程儀表板練習。
 
-The starter project for Matt Pocock's AI Hero course on coding with AI.
+Practice for Matt Pocock's AI Hero course on coding with AI, with the course's starter project and my version of its dashboard exercise.
 
 ### ian-ags
 
@@ -55,99 +55,23 @@ The starter project for Matt Pocock's AI Hero course on coding with AI.
 
 My Claude Code setup of skills, agents and hooks, with some skills adapted from other people's projects and a deploy script that can roll back.
 
-### dojo
+### OS scheduler experiment
 
-2026-06-28 · Markdown、Python · 私有 private
+2026-05-30 · C、Linux kernel · 私有 private
 
-個人學習基地，用來放學習計畫和每週進度，再用 Python 腳本產生進度看板。
+研究作業系統怎麼把 CPU 時間分給同時執行的程式。我修改 Linux 6.8 kernel 的排程器，讓程式可以要求優先使用 CPU，再讓三個相同的計算程式搶同一顆 CPU，比較完成時間。平分 CPU 時，三個程式各花約 9.4 秒。讓其中一個優先後，它只花約 3.0 秒，另外兩個仍然約 9.4 秒。日期是實驗開始的日子。
 
-My learning base, with study plans, weekly progress notes and a script that builds the progress board.
-
-### OSTEP_notebooklm
-
-2026-03-10 · PDF、純文字 · 私有 private
-
-把作業系統教科書 OSTEP 的章節和範例程式整理成可以匯入 NotebookLM 的教材。
-
-Chapters and sample code from the OSTEP textbook, prepared as sources for NotebookLM.
-
-### NCU_os
-
-2026-03-07 · C、Linux kernel · 私有 private
-
-中央大學資工系「作業系統」課程的作業和期末專題。期末專題修改 Linux 6.8 kernel，加了自己的 system call 並調整行程排程。
-
-Coursework for an operating systems class at National Central University, ending in a Linux 6.8 kernel patch.
+A study of how an operating system shares the CPU between running programs. I changed the Linux 6.8 scheduler so that a program can ask for priority, then timed three identical programs on one CPU. With equal shares, each took about 9.4 seconds. With priority, one took about 3.0 seconds and the other two still took about 9.4.
 
 ### [ostep-homework](https://github.com/evilryo0309/ostep-homework)
 
 2026-03-05 · C、Python
 
-OSTEP 官方作業的 fork。我的解答在 `playground` 分支，涵蓋 CPU 排程、虛擬記憶體、執行緒和檔案系統。日期是我自己的第一個 commit。
+OSTEP 官方作業的 fork。我的解答在 `playground` 分支，涵蓋 CPU 排程、虛擬記憶體、執行緒和檔案系統。我也 fork 了官方範例程式 [ostep-code](https://github.com/evilryo0309/ostep-code)，在同名分支重新排版第 2 章的範例，並補上註解。日期是我在 ostep-homework 的第一個 commit。
 
-A fork of the official OSTEP homework, with my answers on the `playground` branch.
-
-### [ostep-code](https://github.com/evilryo0309/ostep-code)
-
-2026-03-02 · C
-
-OSTEP 官方範例程式的 fork。我在 `playground` 分支重新排版第 2 章的範例，並補上註解。日期是我自己的第一個 commit。
-
-A fork of the official OSTEP sample code, where I reformatted and commented the chapter 2 examples on the `playground` branch.
-
-### CU_ml
-
-2026-01-24 · Python、Jupyter Notebook · 私有 private
-
-Coursera 上科羅拉多大學波德分校機器學習專項課程的教材和 lab，搭配 ISLP 課本。我寫完了前兩份 lab，ISLP 第 2 章的筆記由 Claude 撰寫。
-
-Materials for CU Boulder's machine learning specialization on Coursera, where I did the first two labs and Claude wrote the textbook notes.
-
-## 2025
-
-### GT_CS6200
-
-2025-12-17 · C、pthreads、socket · 私有 private
-
-自學喬治亞理工 CS6200「作業系統導論」的紀錄，收了到 pthreads 為止的課程逐字稿和測驗截圖，並寫了第一份習題的多執行緒和 socket 程式。
-
-Course transcripts from Georgia Tech's CS6200, Introduction to Operating Systems, with my C programs for the first problem set.
-
-### StickerSmash
-
-2025-06-16 · TypeScript、React Native、Expo · 私有 private
-
-跟著 Expo 官方教學做的手機 app，選一張照片、貼上 emoji 貼圖，再存回相簿。
-
-A mobile app from the Expo tutorial that puts emoji stickers on a photo and saves it.
-
-<img src="assets/stickersmash.jpg" alt="StickerSmash 選貼圖的畫面，用教學內附的範例照片" width="240">
-
-### CU_nws
-
-2025-04-06 · Python、Linux、Jupyter Notebook · 私有 private
-
-Coursera 上科羅拉多大學波德分校網路系統專項課程的筆記和 lab，從連結層、網路層一路到應用層，再到 Linux 和雲端網路。
-
-Notes and labs for CU Boulder's network systems specialization, from the link layer to cloud networking.
+A fork of the official OSTEP homework, with my answers on the `playground` branch. I also forked the official sample code, where I reformatted and commented the chapter 2 examples on a branch of the same name.
 
 ## 2024
-
-### CU_dsa
-
-2024-09-08 · Python、Jupyter Notebook · 私有 private
-
-Coursera 上科羅拉多大學波德分校資料結構與演算法專項課程的筆記和程式作業，包含排序、雜湊、樹、圖和動態規劃。
-
-Notes and programming assignments for CU Boulder's data structures and algorithms specialization.
-
-### CU_dsf
-
-2024-09-07 · R、Jupyter Notebook · 私有 private
-
-Coursera 上科羅拉多大學波德分校統計推論專項課程的筆記，內容是第一門課的機率論。
-
-Notes on probability theory, from CU Boulder's statistical inference specialization.
 
 ### [Web_Scraping_in_Python_Selenium_Scrapy_ChatGPT_Prize_2024](https://github.com/evilryo0309/Web_Scraping_in_Python_Selenium_Scrapy_ChatGPT_Prize_2024)
 
@@ -156,24 +80,6 @@ Notes on probability theory, from CU Boulder's statistical inference specializat
 網頁爬蟲課程的練習，從 BeautifulSoup 和 XPath 開始，再到 Selenium 和 Scrapy。
 
 Course exercises in web scraping, from BeautifulSoup to Selenium and Scrapy.
-
-## 2023
-
-### next-app
-
-2023-11-27 · TypeScript、Next.js、Prisma、MySQL、NextAuth · 私有 private
-
-Next.js 14 App Router 的練習專案，試做登入、資料庫、圖片上傳和寄信。
-
-A Next.js 14 practice project covering sign-in, a database, image upload and email.
-
-### gcp_cloud_build
-
-2023-04-28 · Google Cloud Build、Docker、Cloud Run、GKE · 私有 private
-
-Google Cloud Build 的部署範本。推一個 git tag，就會打包 Docker image，再部署到 Cloud Run 或 GKE。
-
-Cloud Build templates that turn a git tag into a deploy on Cloud Run or GKE.
 
 ## 2022
 
@@ -195,22 +101,6 @@ C++ socket exercises, each a separate small project: TCP and UDP wrapper classes
 
 ## 2021
 
-### [leetcode-csharp](https://github.com/evilryo0309/leetcode-csharp)
-
-2021-10-17 · C#、.NET 5
-
-用 C# 寫 LeetCode，完成第 1 到第 4 題。
-
-LeetCode problems 1 to 4 solved in C#.
-
-### [CSharpExercises](https://github.com/evilryo0309/CSharpExercises)
-
-2021-09-21 · C#、.NET 5
-
-csharpexercises.com 的 C# 練習題，答案是另一位作者寫的。我把分開的檔案合併成一個 `Program.cs`，替每題補上題目連結，再加上 `Debug.Assert` 檢查。我自己的 commit 從 2021-10-22 開始。
-
-Another author's answers to exercises from csharpexercises.com, which I merged into one program and gave `Debug.Assert` checks.
-
 ### [ShaderDevelopmentFromScratchForUnityWithCg](https://github.com/evilryo0309/ShaderDevelopmentFromScratchForUnityWithCg)
 
 2021-04-10 · ShaderLab、Cg、Unity · 2021 年 4 月上傳 uploaded April 2021
@@ -218,22 +108,6 @@ Another author's answers to exercises from csharpexercises.com, which I merged i
 Unity shader 課程的練習，八個章節共 49 個 shader。repo 裡沒有可靠的製作日期，所以用上傳日期。
 
 Practice from a Unity shader course, with 49 shaders across eight chapters.
-
-### [evilryo0309.github.io](https://github.com/evilryo0309/evilryo0309.github.io)
-
-2021-04-05 · Jekyll、GitHub Pages
-
-更早的個人部落格，留有一篇文章，寫為什麼要開始記錄學習足跡。[網站](https://evilryo0309.github.io/)還開著。
-
-My earlier blog on GitHub Pages, with one post on why I started keeping a learning trail.
-
-### [evilryo0309](https://github.com/evilryo0309/evilryo0309)
-
-2021-04-05 · Markdown
-
-我的 GitHub 個人首頁。
-
-My GitHub profile page.
 
 ### [MASM-tools](https://github.com/evilryo0309/MASM-tools)
 
