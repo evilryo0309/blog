@@ -1,8 +1,8 @@
 # 作品集 Portfolio
 
-這裡列出我的作品和學習紀錄，新的在前。日期是 repo 的第一個 commit。標示「私有 private」的 repo 沒有公開，所以只有說明，沒有連結。畫面截圖用的都是示範資料。
+這裡列出我的作品和學習紀錄，新的在前。日期是 repo 的第一個 commit。2017 和 2018 年的七個 Unity 專案例外，日期取自專案自己的檔案記錄的最早建立時間，2021 年 4 月才上傳到 GitHub。標示「私有 private」的 repo 沒有公開，所以只有說明，沒有連結。畫面截圖用的都是示範資料。
 
-My projects and study history, newest first. Each date is the repo's first commit. Repos marked private have a description but no link, and every screenshot shows demo data.
+My projects and study history, newest first. Each date is the repo's first commit, except for the seven Unity projects from 2017 and 2018. Those dates are the earliest creation dates recorded in each project's own files, and I uploaded the projects to GitHub in April 2021. Repos marked private have a description but no link, and every screenshot shows demo data.
 
 ## 2026
 
@@ -10,11 +10,11 @@ My projects and study history, newest first. Each date is the repo's first commi
 
 2026-12-12 · Python、FastAPI、Next.js、SQLite、本地 LLM · 私有 private
 
-跑在餐廳店內主機上的 AI Agent，回答店長「成本為什麼變高、哪道菜最常被剩下」。計算都交給工具做，模型回答前會逐一驗證每個數字，原始資料不離開店。
+跑在餐廳店內主機上的 AI Agent，回答店長「成本為什麼變高、哪道菜最常被剩下」。計算都交給工具做，模型回答前會逐一驗證每個數字，原始資料不離開店。目前是最小版，用的是模擬資料。
 
-An AI agent that runs on a restaurant's own machine and checks every number before it answers.
+An AI agent that runs on a restaurant's own machine and checks every number before it answers, now a minimal version on simulated data.
 
-<img src="assets/nonnai.png" alt="NonnAI 用模擬資料回答培根用量偏高的原因，右側列出工具呼叫和數字驗證結果" width="640">
+<img src="assets/nonnai.png" alt="NonnAI 用模擬資料和錄製的模型回覆，回答培根蛋黃麵這週賣了幾份，右側的紀錄顯示第一版草稿的數字驗證未通過，重寫後才通過" width="640">
 
 ### ledgerly
 
@@ -167,16 +167,6 @@ Next.js 14 App Router 的練習專案，試做登入、資料庫、圖片上傳�
 
 A Next.js 14 practice project covering sign-in, a database, image upload and email.
 
-### reactjs-dashboard
-
-2023-11-23 · TypeScript、Next.js、PostgreSQL、Tailwind CSS · 私有 private
-
-跟著 Next.js 官方課程做的財務儀表板。首頁的圖表和卡片已完成，發票和客戶頁還沒做。
-
-A finance dashboard from the official Next.js course, with the overview page done and the rest unfinished.
-
-<img src="assets/reactjs-dashboard.png" alt="reactjs-dashboard 儀表板首頁，示範資料" width="640">
-
 ### gcp_cloud_build
 
 2023-04-28 · Google Cloud Build、Docker、Cloud Run、GKE · 私有 private
@@ -221,67 +211,11 @@ csharpexercises.com 的 C# 練習題，答案是另一位作者寫的。我把�
 
 Another author's answers to exercises from csharpexercises.com, which I merged into one program and gave `Debug.Assert` checks.
 
-### [tdd-practice](https://github.com/evilryo0309/tdd-practice)
-
-2021-04-11 · C#、Unity、NUnit
-
-在 Unity 裡練習測試驅動開發，用 34 個測試做出一條生命值愛心列。
-
-Test-driven development practice in Unity, building a heart health bar with 34 tests.
-
-### [number-wizard](https://github.com/evilryo0309/number-wizard)
-
-2021-04-11 · C#、Unity
-
-猜數字遊戲，玩家心裡想一個 1 到 1000 的數字，由電腦用二分搜尋來猜。
-
-A game where the computer guesses your number between 1 and 1000 by binary search.
-
-### [text101](https://github.com/evilryo0309/text101)
-
-2021-04-11 · C#、Unity
-
-文字冒險遊戲，用狀態機控制劇情。
-
-A text adventure driven by a state machine.
-
-### [number-wizard-ui](https://github.com/evilryo0309/number-wizard-ui)
-
-2021-04-11 · C#、Unity
-
-猜數字遊戲的按鈕介面版，有開始、遊戲和結束等四個場景。
-
-The number guessing game again, with buttons and four scenes.
-
-### [laser-defender](https://github.com/evilryo0309/laser-defender)
-
-2021-04-11 · C#、Unity
-
-2D 太空射擊遊戲，敵機會排成隊形進攻。
-
-A 2D space shooter with enemy formations.
-
-### [glitch-garden](https://github.com/evilryo0309/glitch-garden)
-
-2021-04-10 · C#、Unity
-
-還沒完成的花園防禦遊戲，做了選單、設定畫面和角色動畫，還沒有關卡內的玩法。
-
-An unfinished garden defense game with menus, options and character animations.
-
-### [block-breaker](https://github.com/evilryo0309/block-breaker)
-
-2021-04-10 · C#、Unity
-
-跟著教學做的打磚塊遊戲，共三關。
-
-A brick breaker game with three levels, made by following a tutorial.
-
 ### [ShaderDevelopmentFromScratchForUnityWithCg](https://github.com/evilryo0309/ShaderDevelopmentFromScratchForUnityWithCg)
 
-2021-04-10 · ShaderLab、Cg、Unity
+2021-04-10 · ShaderLab、Cg、Unity · 2021 年 4 月上傳 uploaded April 2021
 
-Unity shader 課程的練習，八個章節共 49 個 shader。
+Unity shader 課程的練習，八個章節共 49 個 shader。repo 裡沒有可靠的製作日期，所以用上傳日期。
 
 Practice from a Unity shader course, with 49 shaders across eight chapters.
 
@@ -328,3 +262,63 @@ Eight console examples from chapter 2 of a Visual F# 2017 book.
 Jenkins 課程範例專案的 fork，我用它試 Maven 的 checkstyle 外掛設定，並修正 checkstyle 警告。日期是我自己的第一個 commit。
 
 A fork of a Jenkins course project, where I tried Maven checkstyle settings and fixed checkstyle warnings.
+
+## 2018
+
+### [glitch-garden](https://github.com/evilryo0309/glitch-garden)
+
+2018-01-28 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+還沒完成的花園防禦遊戲，做了選單、設定畫面和角色動畫，還沒有關卡內的玩法。
+
+An unfinished garden defense game with menus, options and character animations.
+
+### [laser-defender](https://github.com/evilryo0309/laser-defender)
+
+2018-01-18 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+2D 太空射擊遊戲，敵機會排成隊形進攻。
+
+A 2D space shooter with enemy formations.
+
+### [block-breaker](https://github.com/evilryo0309/block-breaker)
+
+2018-01-07 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+跟著教學做的打磚塊遊戲，共三關。
+
+A brick breaker game with three levels, made by following a tutorial.
+
+### [number-wizard-ui](https://github.com/evilryo0309/number-wizard-ui)
+
+2018-01-06 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+猜數字遊戲的按鈕介面版，有開始、遊戲和結束等四個場景。
+
+The number guessing game again, with buttons and four scenes.
+
+## 2017
+
+### [text101](https://github.com/evilryo0309/text101)
+
+2017-12-29 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+文字冒險遊戲，用狀態機控制劇情。日期是舊版的，未完成的新版沒有記錄建立日期。
+
+A text adventure driven by a state machine.
+
+### [number-wizard](https://github.com/evilryo0309/number-wizard)
+
+2017-12-28 · C#、Unity · 2021 年 4 月上傳 uploaded April 2021
+
+猜數字遊戲，玩家心裡想一個 1 到 1000 的數字，由電腦用二分搜尋來猜。
+
+A game where the computer guesses your number between 1 and 1000 by binary search.
+
+### [tdd-practice](https://github.com/evilryo0309/tdd-practice)
+
+2017-09-05 · C#、Unity、NUnit · 2021 年 4 月上傳 uploaded April 2021
+
+在 Unity 裡練習測試驅動開發，用 34 個測試做出一條生命值愛心列。
+
+Test-driven development practice in Unity, building a heart health bar with 34 tests.
