@@ -5,6 +5,7 @@
 Tonight, let's reflect. 今晚，來點沉澱自己。
 
 [Portal 傳送門](https://github.com/evilryo0309/blog/issues)
+The files in this repo are under the [MIT licence](LICENSE), which does not cover the posts in Issues. 這個 repo 裡的檔案用 MIT 授權，Issues 裡的文章不包含在內。
 
 ## 目錄
 1. [Some Aids for Learning Using the Bottom-Up Approach. 學習方式使用由下而上的一些輔助。](https://github.com/evilryo0309/blog/issues/1) 2024-06-01
